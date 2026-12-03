@@ -1,0 +1,51 @@
+version: '3.8'
+
+services:
+  zookeeper:
+    image: quay.io/debezium/zookeeper:2.4
+    container_name: unsoed_zookeeper
+    ports:
+      - "2181:2181"
+    networks:
+      - microservices_net
+
+  kafka:
+    image: quay.io/debezium/kafka:2.4
+    container_name: unsoed_kafka
+    ports:
+      # Port 9092 untuk script Python di laptop (Host)
+      - "9092:9092"
+    environment:
+      - ZOOKEEPER_CONNECT=zookeeper:2181
+      # MEMBUAT 2 PINTU KAFKA (INTERNAL & EXTERNAL)
+      - KAFKA_LISTENERS=INTERNAL://0.0.0.0:29092,EXTERNAL://0.0.0.0:9092
+      - KAFKA_ADVERTISED_LISTENERS=INTERNAL://kafka:29092,EXTERNAL://localhost:9092
+      - KAFKA_LISTENER_SECURITY_PROTOCOL_MAP=INTERNAL:PLAINTEXT,EXTERNAL:PLAINTEXT
+      - KAFKA_INTER_BROKER_LISTENER_NAME=INTERNAL
+    depends_on:
+      - zookeeper
+    networks:
+      - microservices_net
+
+  connect:
+    image: quay.io/debezium/connect:2.4
+    container_name: unsoed_debezium_connect
+    ports:
+      - "8083:8083"
+    environment:
+      # Debezium diarahkan ke pintu INTERNAL Kafka
+      - BOOTSTRAP_SERVERS=kafka:29092
+      - GROUP_ID=1
+      - CONFIG_STORAGE_TOPIC=my_connect_configs
+      - OFFSET_STORAGE_TOPIC=my_connect_offsets
+      - STATUS_STORAGE_TOPIC=my_connect_statuses
+    depends_on:
+      - kafka
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    networks:
+      - microservices_net
+
+networks:
+  microservices_net:
+    driver: bridge
