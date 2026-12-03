@@ -1,6 +1,6 @@
 # Kafkatest: Dual-Write vs Transactional Outbox saat layanan terganggu
 
-Repo eksperimen untuk naskah *"An Empirical Evaluation of Dual-Write and Transactional Outbox
+Repo untuk eksperimen untuk naskah *"An Empirical Evaluation of Dual-Write and Transactional Outbox
 Patterns under Service Disruptions: A Campus Information System Case Study"* .
 
 Dua service, **Finance** dan **Academic**, masing-masing punya database sendiri. Saat pembayaran

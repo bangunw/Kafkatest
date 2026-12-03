@@ -16,3 +16,4 @@ tools/
 
 # Smoke test (kode sebelum session_timeout 10 s; bukan data naskah)
 results/v2_smoke/
+.claude/
