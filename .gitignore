@@ -1,22 +1,18 @@
+# Kredensial
 .env
+
+# Python
 __pycache__/
-*.pyc
-*.pyo
-*.pyd
-*.pyw
-*.pyz
-*.pywz
-*.pyzw
-*.pyzwz
-*.pyzwzw
+*.py[cod]
 venv/
+
+# Log umum (log eksperimen di results/ ditambahkan eksplisit dengan git add -f)
 *.log
-*.log.*
-*.log.*.*
-*.log.*.*.*
-*.log.*.*.*.*
-*.log.*.*.*.*.*
-*.log.*.*.*.*.*.*
-*.log.*.*.*.*.*.*.*
-*.log.*.*.*.*.*.*.*.*
-*.log.*.*.*.*.*.*.*.*.*
+
+# Naskah, catatan kerja, dan skrip pengisian naskah: tidak untuk repo publik
+*.docx
+HANDOFF.md
+tools/
+
+# Smoke test (kode sebelum session_timeout 10 s; bukan data naskah)
+results/v2_smoke/

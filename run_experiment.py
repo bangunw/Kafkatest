@@ -1,3 +1,15 @@
+"""Eksperimen v1 (Tabel 2 naskah): 5 tingkat beban x 2 pola x 3 iterasi, outage 5 detik.
+
+Logika eksperimen tidak diubah sejak run 23 Feb 2026; yang berubah hanya cara membaca
+kredensial (config.py / .env). Service dijalankan sebagai subprocess (bukan container)
+dan Academic Service dihentikan dengan terminate() (SIGTERM).
+
+Jalankan dari root repo (path service relatif), dan matikan dulu container service v2
+yang memakai port 5001/5002:
+    docker compose -f infrastructure/docker-compose.yml stop finance_service academic_service
+    venv/bin/python run_experiment.py
+Hasil: tabel finance_db.experiment_results (satu baris per run, tanpa data mentah per request).
+"""
 import subprocess
 import time
 import requests
