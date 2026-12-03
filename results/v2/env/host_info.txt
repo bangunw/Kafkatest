@@ -1,0 +1,8 @@
+2026-12-03T13:56:46Z
+4
+               total        used        free      shared  buff/cache   available
+Mem:            3915        1779         238          37        2225        2135
+Swap:              0           0           0
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vda1        19G  6.2G   13G  34% /
+Linux kafka-test 6.8.0-151-generic #151-Ubuntu SMP PREEMPT_DYNAMIC Wed Nov 11 01:28:36 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux

@@ -7,16 +7,18 @@ import sys
 import numpy as np
 import threading
 
+from config import db_connect
+
 # Konfigurasi Eksperimen
 LOAD_VARIATIONS = [100, 500, 1000, 5000, 10000]
 ITERATIONS = 3
 CONCURRENT_WORKERS = 20
 
 def get_finance_db():
-    return psycopg2.connect(host='localhost', database='finance_db', user='postgres', password='testit123')
+    return db_connect('finance_db')
 
 def get_academic_db():
-    return psycopg2.connect(host='localhost', database='academic_db', user='postgres', password='testit123')
+    return db_connect('academic_db')
 
 def reset_databases():
     f_conn = get_finance_db()

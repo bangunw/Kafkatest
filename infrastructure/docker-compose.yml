@@ -1,23 +1,27 @@
-version: '3.8'
+name: kafkatest
+
+# Semua port hanya di-bind ke 127.0.0.1: Docker melewati aturan ufw,
+# sehingga port yang di-publish ke 0.0.0.0 akan terbuka ke internet.
+# PostgreSQL berjalan di host (bukan container); kredensial dari ../.env.
 
 services:
   zookeeper:
     image: quay.io/debezium/zookeeper:2.4
     container_name: unsoed_zookeeper
+    restart: unless-stopped
     ports:
-      - "2181:2181"
+      - "127.0.0.1:2181:2181"
     networks:
       - microservices_net
 
   kafka:
     image: quay.io/debezium/kafka:2.4
     container_name: unsoed_kafka
+    restart: unless-stopped
     ports:
-      # Port 9092 untuk script Python di laptop (Host)
-      - "9092:9092"
+      - "127.0.0.1:9092:9092"
     environment:
       - ZOOKEEPER_CONNECT=zookeeper:2181
-      # MEMBUAT 2 PINTU KAFKA (INTERNAL & EXTERNAL)
       - KAFKA_LISTENERS=INTERNAL://0.0.0.0:29092,EXTERNAL://0.0.0.0:9092
       - KAFKA_ADVERTISED_LISTENERS=INTERNAL://kafka:29092,EXTERNAL://localhost:9092
       - KAFKA_LISTENER_SECURITY_PROTOCOL_MAP=INTERNAL:PLAINTEXT,EXTERNAL:PLAINTEXT
@@ -30,10 +34,10 @@ services:
   connect:
     image: quay.io/debezium/connect:2.4
     container_name: unsoed_debezium_connect
+    restart: unless-stopped
     ports:
-      - "8083:8083"
+      - "127.0.0.1:8083:8083"
     environment:
-      # Debezium diarahkan ke pintu INTERNAL Kafka
       - BOOTSTRAP_SERVERS=kafka:29092
       - GROUP_ID=1
       - CONFIG_STORAGE_TOPIC=my_connect_configs
@@ -45,6 +49,32 @@ services:
       - "host.docker.internal:host-gateway"
     networks:
       - microservices_net
+
+  # Service aplikasi memakai network host agar alamat localhost (PostgreSQL :5432,
+  # Kafka :9092, Finance :5001, Academic :5002) sama seperti di kode.
+  # init: true -> tini menjadi PID 1 dan meneruskan SIGTERM dari `docker stop`,
+  # sehingga service langsung mati (tanpa ini Python sebagai PID 1 mengabaikan
+  # SIGTERM dan docker menunggu 10 detik sebelum SIGKILL).
+  finance_service:
+    build: ..
+    image: kafkatest-app
+    container_name: finance_service
+    command: ["python", "finance_service.py"]
+    network_mode: host
+    init: true
+    env_file: ../.env
+
+  academic_service:
+    image: kafkatest-app
+    container_name: academic_service
+    command: ["python", "academic_service.py"]
+    network_mode: host
+    init: true
+    env_file: ../.env
+    environment:
+      - ACADEMIC_MODE=${ACADEMIC_MODE:-1}
+    depends_on:
+      - finance_service
 
 networks:
   microservices_net:

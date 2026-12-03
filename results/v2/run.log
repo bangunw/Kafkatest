@@ -1,0 +1,122 @@
+
+=== DW_L1000_D2_I1: Dual-Write | beban 1000 | downtime 2s | iterasi 1 ===
+[!] docker stop academic_service (downtime 2s)
+[+] docker start academic_service (stop butuh 0.61s)
+--- DW_L1000_D2_I1: loss 126/1000 (12.60%), dup None, avg 138.99 ms, p95 291.56 ms, downtime aktual 2.00s, ready 3.8792s, consumer Nones, recovery Nones, e2e 52.7 ms
+
+=== OB_L1000_D2_I1: Outbox Pattern | beban 1000 | downtime 2s | iterasi 1 ===
+[!] docker stop academic_service (downtime 2s)
+[+] docker start academic_service (stop butuh 2.44s)
+--- OB_L1000_D2_I1: loss 0/1000 (0.00%), dup 38, avg 100.20 ms, p95 229.38 ms, downtime aktual 2.00s, ready 1.3147s, consumer 4.5944s, recovery 43.8401s, e2e 4731.0 ms
+
+=== DW_L1000_D2_I2: Dual-Write | beban 1000 | downtime 2s | iterasi 2 ===
+[!] docker stop academic_service (downtime 2s)
+[+] docker start academic_service (stop butuh 0.97s)
+--- DW_L1000_D2_I2: loss 81/1000 (8.10%), dup None, avg 111.84 ms, p95 336.73 ms, downtime aktual 2.00s, ready 1.2782s, consumer Nones, recovery Nones, e2e 71.2 ms
+
+=== OB_L1000_D2_I2: Outbox Pattern | beban 1000 | downtime 2s | iterasi 2 ===
+[!] docker stop academic_service (downtime 2s)
+[+] docker start academic_service (stop butuh 1.13s)
+--- OB_L1000_D2_I2: loss 0/1000 (0.00%), dup 41, avg 59.31 ms, p95 102.15 ms, downtime aktual 2.00s, ready 1.5724s, consumer 5.8944s, recovery 45.974s, e2e 5269.8 ms
+
+=== DW_L1000_D2_I3: Dual-Write | beban 1000 | downtime 2s | iterasi 3 ===
+[!] docker stop academic_service (downtime 2s)
+[+] docker start academic_service (stop butuh 2.70s)
+--- DW_L1000_D2_I3: loss 113/1000 (11.30%), dup None, avg 119.71 ms, p95 498.22 ms, downtime aktual 2.00s, ready 1.2515s, consumer Nones, recovery Nones, e2e 59.3 ms
+
+=== OB_L1000_D2_I3: Outbox Pattern | beban 1000 | downtime 2s | iterasi 3 ===
+[!] docker stop academic_service (downtime 2s)
+[+] docker start academic_service (stop butuh 0.76s)
+--- OB_L1000_D2_I3: loss 0/1000 (0.00%), dup 32, avg 151.05 ms, p95 729.94 ms, downtime aktual 2.00s, ready 1.3686s, consumer 6.314s, recovery 65.2799s, e2e 16429.7 ms
+
+=== DW_L1000_D5_I1: Dual-Write | beban 1000 | downtime 5s | iterasi 1 ===
+[!] docker stop academic_service (downtime 5s)
+[+] docker start academic_service (stop butuh 2.10s)
+--- DW_L1000_D5_I1: loss 171/1000 (17.10%), dup None, avg 143.63 ms, p95 241.43 ms, downtime aktual 5.00s, ready 1.6304s, consumer Nones, recovery Nones, e2e 69.0 ms
+
+=== OB_L1000_D5_I1: Outbox Pattern | beban 1000 | downtime 5s | iterasi 1 ===
+[!] docker stop academic_service (downtime 5s)
+[+] docker start academic_service (stop butuh 2.37s)
+--- OB_L1000_D5_I1: loss 0/1000 (0.00%), dup 23, avg 102.61 ms, p95 363.30 ms, downtime aktual 5.00s, ready 2.722s, consumer 2.7533s, recovery 63.0079s, e2e 18601.9 ms
+
+=== DW_L1000_D5_I2: Dual-Write | beban 1000 | downtime 5s | iterasi 2 ===
+[!] docker stop academic_service (downtime 5s)
+[+] docker start academic_service (stop butuh 1.46s)
+--- DW_L1000_D5_I2: loss 154/1000 (15.40%), dup None, avg 142.56 ms, p95 294.49 ms, downtime aktual 5.00s, ready 1.4565s, consumer Nones, recovery Nones, e2e 86.3 ms
+
+=== OB_L1000_D5_I2: Outbox Pattern | beban 1000 | downtime 5s | iterasi 2 ===
+[!] docker stop academic_service (downtime 5s)
+[+] docker start academic_service (stop butuh 2.19s)
+--- OB_L1000_D5_I2: loss 0/1000 (0.00%), dup 30, avg 89.89 ms, p95 227.07 ms, downtime aktual 5.00s, ready 2.2156s, consumer 2.3153s, recovery 58.5605s, e2e 15273.0 ms
+
+=== DW_L1000_D5_I3: Dual-Write | beban 1000 | downtime 5s | iterasi 3 ===
+[!] docker stop academic_service (downtime 5s)
+[+] docker start academic_service (stop butuh 1.06s)
+--- DW_L1000_D5_I3: loss 150/1000 (15.00%), dup None, avg 234.44 ms, p95 859.89 ms, downtime aktual 5.00s, ready 1.639s, consumer Nones, recovery Nones, e2e 154.5 ms
+
+=== OB_L1000_D5_I3: Outbox Pattern | beban 1000 | downtime 5s | iterasi 3 ===
+[!] docker stop academic_service (downtime 5s)
+[+] docker start academic_service (stop butuh 1.16s)
+--- OB_L1000_D5_I3: loss 0/1000 (0.00%), dup 36, avg 138.52 ms, p95 593.51 ms, downtime aktual 5.00s, ready 1.2609s, consumer 2.9287s, recovery 69.4058s, e2e 23940.3 ms
+
+=== DW_L1000_D10_I1: Dual-Write | beban 1000 | downtime 10s | iterasi 1 ===
+[!] docker stop academic_service (downtime 10s)
+[+] docker start academic_service (stop butuh 1.06s)
+--- DW_L1000_D10_I1: loss 247/1000 (24.70%), dup None, avg 176.92 ms, p95 542.10 ms, downtime aktual 10.00s, ready 1.4151s, consumer Nones, recovery Nones, e2e 120.8 ms
+
+=== OB_L1000_D10_I1: Outbox Pattern | beban 1000 | downtime 10s | iterasi 1 ===
+[!] docker stop academic_service (downtime 10s)
+[+] docker start academic_service (stop butuh 2.37s)
+--- OB_L1000_D10_I1: loss 0/1000 (0.00%), dup 40, avg 96.96 ms, p95 167.40 ms, downtime aktual 10.00s, ready 1.6406s, consumer 1.6814s, recovery 60.6874s, e2e 22964.8 ms
+
+=== DW_L1000_D10_I2: Dual-Write | beban 1000 | downtime 10s | iterasi 2 ===
+[!] docker stop academic_service (downtime 10s)
+[+] docker start academic_service (stop butuh 0.69s)
+--- DW_L1000_D10_I2: loss 246/1000 (24.60%), dup None, avg 148.97 ms, p95 273.88 ms, downtime aktual 10.00s, ready 1.8345s, consumer Nones, recovery Nones, e2e 98.5 ms
+
+=== OB_L1000_D10_I2: Outbox Pattern | beban 1000 | downtime 10s | iterasi 2 ===
+[!] docker stop academic_service (downtime 10s)
+[+] docker start academic_service (stop butuh 5.53s)
+--- OB_L1000_D10_I2: loss 0/1000 (0.00%), dup 34, avg 170.48 ms, p95 1071.76 ms, downtime aktual 10.00s, ready 1.3855s, consumer 1.3942s, recovery 59.3851s, e2e 22727.7 ms
+
+=== DW_L1000_D10_I3: Dual-Write | beban 1000 | downtime 10s | iterasi 3 ===
+[!] docker stop academic_service (downtime 10s)
+[+] docker start academic_service (stop butuh 0.90s)
+--- DW_L1000_D10_I3: loss 252/1000 (25.20%), dup None, avg 117.93 ms, p95 210.95 ms, downtime aktual 10.00s, ready 1.9282s, consumer Nones, recovery Nones, e2e 72.5 ms
+
+=== OB_L1000_D10_I3: Outbox Pattern | beban 1000 | downtime 10s | iterasi 3 ===
+[!] docker stop academic_service (downtime 10s)
+[+] docker start academic_service (stop butuh 0.65s)
+--- OB_L1000_D10_I3: loss 0/1000 (0.00%), dup 30, avg 82.60 ms, p95 132.09 ms, downtime aktual 10.00s, ready 2.5086s, consumer 2.5054s, recovery 62.6797s, e2e 22309.9 ms
+
+=== DW_L1000_D15_I1: Dual-Write | beban 1000 | downtime 15s | iterasi 1 ===
+[!] docker stop academic_service (downtime 15s)
+[+] docker start academic_service (stop butuh 1.79s)
+--- DW_L1000_D15_I1: loss 371/1000 (37.10%), dup None, avg 111.75 ms, p95 178.89 ms, downtime aktual 15.00s, ready 2.1047s, consumer Nones, recovery Nones, e2e 61.0 ms
+
+=== OB_L1000_D15_I1: Outbox Pattern | beban 1000 | downtime 15s | iterasi 1 ===
+[!] docker stop academic_service (downtime 15s)
+[+] docker start academic_service (stop butuh 0.85s)
+--- OB_L1000_D15_I1: loss 0/1000 (0.00%), dup 22, avg 68.68 ms, p95 111.88 ms, downtime aktual 15.00s, ready 1.6249s, consumer 1.6284s, recovery 53.7235s, e2e 21793.6 ms
+
+=== DW_L1000_D15_I2: Dual-Write | beban 1000 | downtime 15s | iterasi 2 ===
+[!] docker stop academic_service (downtime 15s)
+[+] docker start academic_service (stop butuh 2.98s)
+--- DW_L1000_D15_I2: loss 377/1000 (37.70%), dup None, avg 110.17 ms, p95 313.71 ms, downtime aktual 15.00s, ready 1.23s, consumer Nones, recovery Nones, e2e 60.3 ms
+
+=== OB_L1000_D15_I2: Outbox Pattern | beban 1000 | downtime 15s | iterasi 2 ===
+[!] docker stop academic_service (downtime 15s)
+[+] docker start academic_service (stop butuh 2.21s)
+--- OB_L1000_D15_I2: loss 0/1000 (0.00%), dup 51, avg 113.32 ms, p95 619.61 ms, downtime aktual 15.00s, ready 1.6031s, consumer 1.5865s, recovery 54.5143s, e2e 20296.8 ms
+
+=== DW_L1000_D15_I3: Dual-Write | beban 1000 | downtime 15s | iterasi 3 ===
+[!] docker stop academic_service (downtime 15s)
+[+] docker start academic_service (stop butuh 1.29s)
+--- DW_L1000_D15_I3: loss 351/1000 (35.10%), dup None, avg 237.99 ms, p95 1189.19 ms, downtime aktual 15.00s, ready 1.6188s, consumer Nones, recovery Nones, e2e 110.9 ms
+
+=== OB_L1000_D15_I3: Outbox Pattern | beban 1000 | downtime 15s | iterasi 3 ===
+[!] docker stop academic_service (downtime 15s)
+[+] docker start academic_service (stop butuh 7.03s)
+--- OB_L1000_D15_I3: loss 0/1000 (0.00%), dup 3, avg 430.85 ms, p95 2004.23 ms, downtime aktual 15.00s, ready 3.6933s, consumer 3.6666s, recovery 61.051s, e2e 33014.1 ms
+
+[OK] Selesai. Data: tabel experiment_results_v2 dan folder results/v2/

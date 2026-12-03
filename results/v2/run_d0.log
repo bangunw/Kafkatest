@@ -1,0 +1,20 @@
+
+=== DW_L1000_D0_I1: Dual-Write | beban 1000 | downtime 0s | iterasi 1 ===
+--- DW_L1000_D0_I1: loss 0/1000 (0.00%), dup None, avg 169.75 ms, p95 409.87 ms, downtime aktual 0.00s, ready Nones, consumer Nones, recovery Nones, e2e 92.3 ms
+
+=== OB_L1000_D0_I1: Outbox Pattern | beban 1000 | downtime 0s | iterasi 1 ===
+--- OB_L1000_D0_I1: loss 0/1000 (0.00%), dup 0, avg 108.93 ms, p95 282.13 ms, downtime aktual 0.00s, ready Nones, consumer Nones, recovery Nones, e2e 7282.1 ms
+
+=== DW_L1000_D0_I2: Dual-Write | beban 1000 | downtime 0s | iterasi 2 ===
+--- DW_L1000_D0_I2: loss 0/1000 (0.00%), dup None, avg 181.66 ms, p95 419.78 ms, downtime aktual 0.00s, ready Nones, consumer Nones, recovery Nones, e2e 113.5 ms
+
+=== OB_L1000_D0_I2: Outbox Pattern | beban 1000 | downtime 0s | iterasi 2 ===
+--- OB_L1000_D0_I2: loss 0/1000 (0.00%), dup 0, avg 141.91 ms, p95 517.44 ms, downtime aktual 0.00s, ready Nones, consumer Nones, recovery Nones, e2e 10390.3 ms
+
+=== DW_L1000_D0_I3: Dual-Write | beban 1000 | downtime 0s | iterasi 3 ===
+--- DW_L1000_D0_I3: loss 0/1000 (0.00%), dup None, avg 224.90 ms, p95 899.45 ms, downtime aktual 0.00s, ready Nones, consumer Nones, recovery Nones, e2e 136.0 ms
+
+=== OB_L1000_D0_I3: Outbox Pattern | beban 1000 | downtime 0s | iterasi 3 ===
+--- OB_L1000_D0_I3: loss 0/1000 (0.00%), dup 0, avg 68.80 ms, p95 86.88 ms, downtime aktual 0.00s, ready Nones, consumer Nones, recovery Nones, e2e 1991.0 ms
+
+[OK] Selesai. Data: tabel experiment_results_v2 dan folder results/v2/

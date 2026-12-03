@@ -1,0 +1,30 @@
+{
+  "run_id": "DW_L1000_D15_I1",
+  "pattern": "Dual-Write",
+  "load": 1000,
+  "downtime_sec": 15,
+  "iteration": 1,
+  "workers": 20,
+  "submit_interval": 0.05,
+  "chaos_delay": 3.0,
+  "http_timeout": 2,
+  "poll": 0.1,
+  "epoch": {
+    "load_start": 1796304514.4901645,
+    "submit_end": 1796304564.7910657,
+    "load_end": 1796304564.8601656,
+    "stop_cmd": 1796304517.4904537,
+    "stopped": 1796304519.2843947,
+    "start_cmd": 1796304534.2844932,
+    "start_returned": 1796304535.8727763,
+    "service_ready": 1796304536.3892303,
+    "consumer_ready": null,
+    "recovered": null
+  },
+  "relative_to_start_cmd": {
+    "service_ready": 2.1047,
+    "consumer_ready": null,
+    "recovered": null
+  },
+  "notes": []
+}

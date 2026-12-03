@@ -1,5 +1,8 @@
-flask
-psycopg2-binary
-requests
-kafka-python
-numpy
+# Versi dikunci untuk eksperimen v2 (Des 2026). Image: python:3.12-slim.
+Flask==3.1.3
+Werkzeug==3.1.9
+psycopg2-binary==2.9.13
+requests==2.34.2
+kafka-python==3.0.13
+numpy==2.5.5
+psutil==7.2.2

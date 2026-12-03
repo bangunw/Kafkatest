@@ -1,0 +1,5 @@
+.env
+*.docx
+results/
+venv/
+.git/

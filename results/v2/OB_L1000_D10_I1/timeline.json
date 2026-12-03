@@ -1,0 +1,30 @@
+{
+  "run_id": "OB_L1000_D10_I1",
+  "pattern": "Outbox Pattern",
+  "load": 1000,
+  "downtime_sec": 10,
+  "iteration": 1,
+  "workers": 20,
+  "submit_interval": 0.05,
+  "chaos_delay": 3.0,
+  "http_timeout": 2,
+  "poll": 0.1,
+  "epoch": {
+    "load_start": 1796304083.4679492,
+    "submit_end": 1796304133.7932115,
+    "load_end": 1796304133.8387997,
+    "stop_cmd": 1796304086.4681609,
+    "stopped": 1796304088.8380823,
+    "start_cmd": 1796304098.838184,
+    "start_returned": 1796304100.260205,
+    "service_ready": 1796304100.47874,
+    "consumer_ready": 1796304100.519604,
+    "recovered": 1796304159.525596
+  },
+  "relative_to_start_cmd": {
+    "service_ready": 1.6406,
+    "consumer_ready": 1.6814,
+    "recovered": 60.6874
+  },
+  "notes": []
+}

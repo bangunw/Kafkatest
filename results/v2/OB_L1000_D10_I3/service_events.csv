@@ -1,0 +1,7 @@
+id,event,detail,at_epoch
+1,started,mode=2,1796304413.621944
+2,partitions_assigned,[],1796304413.736456
+3,partitions_assigned,[0],1796304413.885854
+4,started,mode=2,1796304433.866402
+5,partitions_assigned,[],1796304434.019485
+6,partitions_assigned,[0],1796304434.223429
